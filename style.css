@@ -33,3 +33,4 @@ nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 18px 0 8px; padding
 .links .none { color: var(--muted); }
 .card { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 4px 20px; }
 footer { margin-top: 44px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 14px; }
+footer p { margin: 0 0 6px; }
